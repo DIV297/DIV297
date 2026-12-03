@@ -1838,19 +1838,24 @@
     },
     {
       "date": "2026-12-02",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-03",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 4100,
-    "current_streak": 58,
-    "longest_streak": 58,
+    "total": 4101,
+    "current_streak": 59,
+    "longest_streak": 59,
     "best_day": {
       "date": "2026-04-25",
       "count": 68
     },
-    "active_days": 248,
+    "active_days": 249,
     "busiest_weekday": "Tuesday",
     "monthly": {
       "2025-11": 0,
@@ -1866,11 +1871,11 @@
       "2026-09": 264,
       "2026-10": 470,
       "2026-11": 484,
-      "2026-12": 22
+      "2026-12": 23
     },
     "range": [
       "2025-11-30",
-      "2026-12-02"
+      "2026-12-03"
     ]
   }
 }
