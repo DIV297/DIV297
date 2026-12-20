@@ -2,41 +2,6 @@
   "username": "DIV297",
   "days": [
     {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-21",
       "level": 0,
       "count": 0
@@ -1853,19 +1818,24 @@
     },
     {
       "date": "2026-12-19",
+      "level": 2,
+      "count": 23
+    },
+    {
+      "date": "2026-12-20",
       "level": 1,
-      "count": 9
+      "count": 1
     }
   ],
   "stats": {
-    "total": 4271,
-    "current_streak": 76,
-    "longest_streak": 76,
+    "total": 4286,
+    "current_streak": 77,
+    "longest_streak": 77,
     "best_day": {
       "date": "2026-04-25",
       "count": 68
     },
-    "active_days": 266,
+    "active_days": 267,
     "busiest_weekday": "Tuesday",
     "monthly": {
       "2025-12": 0,
@@ -1880,11 +1850,11 @@
       "2026-09": 264,
       "2026-10": 470,
       "2026-11": 488,
-      "2026-12": 189
+      "2026-12": 204
     },
     "range": [
-      "2025-12-14",
-      "2026-12-19"
+      "2025-12-21",
+      "2026-12-20"
     ]
   }
 }
